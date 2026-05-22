@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lumière Studio — Salão de Beleza</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <div class="nav-inner">
+      <a class="nav-logo" href="#inicio">Lumière <span>Studio</span></a>
+      <ul class="nav-links">
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#galeria">Galeria</a></li>
+        <li><a href="#depoimentos">Avaliações</a></li>
+        <li><a href="#contato">Contato</a></li>
+        <li><a href="#agendar" class="nav-cta">Agendar</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="inicio">
+    <div class="hero-inner">
+      <div class="hero-text">
+        <span class="hero-label">Salão de Beleza & Estética</span>
+        <h1 class="hero-title">
+          Onde cada <em>detalhe</em><br>
+          faz parte<br>
+          de você
+        </h1>
+        <p class="hero-desc">
+          No Lumière Studio, beleza não é uma transformação passageira — é a expressão do que você já carrega. Cuidamos de você com técnica, intenção e atenção.
+        </p>
+        <div class="hero-actions">
+          <a href="#agendar" class="btn-primary">Agendar horário</a>
+          <a href="#servicos" class="btn-outline">Ver serviços</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <div class="hero-img-wrap">
+          <!-- Imagem ilustrativa de salão (Unsplash) -->
+          <img src="https://picsum.photos/seed/lumiere-hero/700/875" alt="Interior do Lumière Studio" />
+        </div>
+        <div class="hero-img-badge">
+          <div class="badge-num">8+</div>
+          <div class="badge-text">anos de experiência</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section id="sobre">
+    <div class="section-inner">
+      <div class="sobre-grid">
+        <div class="sobre-img-col">
+          <div class="sobre-img-item">
+            <img src="https://picsum.photos/seed/lumiere-sobre1/500/667" alt="Atendimento no salão" />
+          </div>
+          <div class="sobre-img-item">
+            <img src="https://picsum.photos/seed/lumiere-sobre2/500/667" alt="Produtos de qualidade" />
+          </div>
+        </div>
+        <div class="sobre-texto">
+          <p class="section-label">Nossa história</p>
+          <h2 class="section-title">Um espaço feito<br>com <em>cuidado</em></h2>
+          <div class="divider"></div>
+          <p>
+            O Lumière nasceu de uma convicção simples: todo cliente merece sair daqui se sentindo exatamente como queria. Desde o primeiro dia, construímos um ambiente onde o bem-estar vem antes de qualquer tendência.
+          </p>
+          <p>
+            Nossa equipe se atualiza constantemente, porque entendemos que cuidar bem é também estudar sempre. Produtos selecionados, técnicas aperfeiçoadas e, acima de tudo, escuta. Porque antes de qualquer coisa, queremos entender o que você precisa.
+          </p>
+          <div class="divider"></div>
+          <a href="#agendar" class="btn-primary">Agende sua visita</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVIÇOS -->
+  <section id="servicos">
+    <div class="section-inner">
+      <div class="servicos-header">
+        <div>
+          <p class="section-label">O que oferecemos</p>
+          <h2 class="section-title">Nossos <em>serviços</em></h2>
+        </div>
+        <p class="section-sub" style="max-width:340px; font-size:0.9rem;">
+          Da recepção ao retoque final, cada etapa é tratada com o mesmo nível de atenção.
+        </p>
+      </div>
+
+      <div class="servicos-grid">
+
+        <div class="servico-card">
+          <div class="servico-icon">
+            <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
+          </div>
+          <div class="servico-nome">Corte & Finalização</div>
+          <p class="servico-desc">
+            Cortes masculinos e femininos com técnica personalizada para o seu tipo de cabelo e estilo de vida.
+          </p>
+          <div class="servico-preco">A partir de R$ 65</div>
+        </div>
+
+        <div class="servico-card">
+          <div class="servico-icon">
+            <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          </div>
+          <div class="servico-nome">Coloração & Mechas</div>
+          <p class="servico-desc">
+            Colorações completas, mechas e balayage com produtos de alta performance que preservam a saúde dos fios.
+          </p>
+          <div class="servico-preco">A partir de R$ 130</div>
+        </div>
+
+        <div class="servico-card">
+          <div class="servico-icon">
+            <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <div class="servico-nome">Tratamentos Capilares</div>
+          <p class="servico-desc">
+            Hidratação, reconstrução e nutrição para devolver vida, brilho e leveza aos cabelos que precisam de cuidado especial.
+          </p>
+          <div class="servico-preco">A partir de R$ 90</div>
+        </div>
+
+        <div class="servico-card">
+          <div class="servico-icon">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+          </div>
+          <div class="servico-nome">Manicure & Pedicure</div>
+          <p class="servico-desc">
+            Cuidado completo das mãos e dos pés, com acabamento impecável e produtos testados dermatologicamente.
+          </p>
+          <div class="servico-preco">A partir de R$ 45</div>
+        </div>
+
+        <div class="servico-card">
+          <div class="servico-icon">
+            <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm0 18a8 8 0 1 1 8-8 8 8 0 0 1-8 8z"/><path d="M12 6v6l4 2"/></svg>
+          </div>
+          <div class="servico-nome">Design de Sobrancelhas</div>
+          <p class="servico-desc">
+            Modelagem, henna e micropigmentação que valorizam o olhar e respeitam os traços únicos do seu rosto.
+          </p>
+          <div class="servico-preco">A partir de R$ 35</div>
+        </div>
+
+        <div class="servico-card">
+          <div class="servico-icon">
+            <svg viewBox="0 0 24 24"><path d="M20 7H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2z"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+          </div>
+          <div class="servico-nome">Dia da Noiva</div>
+          <p class="servico-desc">
+            Pacote completo para noivas: penteado, maquiagem, manicure e cuidados da pele para o dia mais especial.
+          </p>
+          <div class="servico-preco">Consulte valores</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERIA -->
+  <section id="galeria">
+    <div class="section-inner">
+      <div class="galeria-header">
+        <p class="section-label">Galeria</p>
+        <h2 class="section-title">Nosso <em>espaço</em></h2>
+        <p class="section-sub">Um ambiente pensado para você se sentir bem desde o momento em que entra.</p>
+      </div>
+      <div class="galeria-grid">
+        <div class="galeria-item g1">
+          <img src="https://picsum.photos/seed/lumiere-gal1/700/875" alt="Salão de beleza interior" />
+        </div>
+        <div class="galeria-item g2">
+          <img src="https://picsum.photos/seed/lumiere-gal2/900/562" alt="Profissional fazendo cabelo" />
+        </div>
+        <div class="galeria-item g3">
+          <img src="https://picsum.photos/seed/lumiere-gal3/500/500" alt="Cadeira de salão" />
+        </div>
+        <div class="galeria-item g4">
+          <img src="https://picsum.photos/seed/lumiere-gal4/500/500" alt="Produtos capilares" />
+        </div>
+        <div class="galeria-item g5">
+          <img src="https://picsum.photos/seed/lumiere-gal5/500/500" alt="Recepção do salão" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEPOIMENTOS -->
+  <section id="depoimentos">
+    <div class="section-inner">
+      <p class="section-label">Avaliações</p>
+      <h2 class="section-title">O que dizem<br>nossas <em>clientes</em></h2>
+      <div class="depo-grid">
+
+        <div class="depo-card">
+          <div class="depo-stars">
+            <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+          </div>
+          <p class="depo-texto">
+            "Fui pela primeira vez sem expectativas altas — e saí completamente encantada. Eles realmente ouviram o que eu queria. Não é só um salão, é um ritual."
+          </p>
+          <div class="depo-autor">
+            <div class="depo-avatar">A</div>
+            <div>
+              <div class="depo-nome">Ana Paula Ribeiro</div>
+              <div class="depo-cargo">Cliente há 3 anos</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="depo-card">
+          <div class="depo-stars">
+            <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+          </div>
+          <p class="depo-texto">
+            "Fiz coloração e hidratação. O resultado superou qualquer expectativa — meu cabelo ficou com um brilho que eu não via há anos. Voltarei com certeza."
+          </p>
+          <div class="depo-autor">
+            <div class="depo-avatar">M</div>
+            <div>
+              <div class="depo-nome">Mariana Costa</div>
+              <div class="depo-cargo">Cliente há 1 ano</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="depo-card">
+          <div class="depo-stars">
+            <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+          </div>
+          <p class="depo-texto">
+            "O espaço é lindo, o atendimento é atencioso do começo ao fim. Vim para o pacote de noiva e foi tudo exatamente como sonhei. Cada detalhe cuidado."
+          </p>
+          <div class="depo-autor">
+            <div class="depo-avatar">F</div>
+            <div>
+              <div class="depo-nome">Fernanda Alves</div>
+              <div class="depo-cargo">Noiva — 2024</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTATO / MAPA -->
+  <section id="contato">
+    <div class="section-inner">
+      <div class="contato-grid">
+        <div class="contato-info">
+          <p class="section-label">Como nos encontrar</p>
+          <h2 class="section-title">Venha nos<br><em>visitar</em></h2>
+          <div class="divider"></div>
+          <p class="section-sub">Estamos num endereço fácil de encontrar, com estacionamento próximo e ambiente acolhedor esperando por você.</p>
+
+          <div class="info-item">
+            <div class="info-icon">
+              <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <div class="info-label">Endereço</div>
+              <div class="info-valor">Rua das Flores, 142 — Centro<br>Sua Cidade — MG</div>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon">
+              <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            </div>
+            <div>
+              <div class="info-label">Horário de funcionamento</div>
+              <div class="info-valor">Seg – Sex: 9h às 19h<br>Sábado: 9h às 17h</div>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon">
+              <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.62 3.38 2 2 0 0 1 3.59 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.56a16 16 0 0 0 6 6l.86-.86a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.5 16z"/></svg>
+            </div>
+            <div>
+              <div class="info-label">Telefone / WhatsApp</div>
+              <div class="info-valor">(35) 99999-0000</div>
+            </div>
+          </div>
+
+          <a href="#agendar" class="btn-primary" style="margin-top:0.5rem;">Agendar pelo WhatsApp</a>
+        </div>
+
+        <div class="mapa-wrap">
+          <!-- Google Maps embed — substitua o src pelo iframe do seu endereço real -->
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3747.3!2d-45.95!3d-21.43!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjHCsDI1JzU0LjgiUyA0NcKwNTcnMDAuMCJX!5e0!3m2!1spt!2sbr!4v1680000000000!5m2!1spt!2sbr"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Localização Lumière Studio"
+          ></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA AGENDAR -->
+  <section id="agendar">
+    <div class="section-inner">
+      <div class="agendar-inner">
+        <p class="section-label">Pronta para começar?</p>
+        <h2 class="section-title">Reserve seu<br><em>horário agora</em></h2>
+        <p class="section-sub">
+          É rápido e simples. Escolha o serviço, o horário e venha cuidar de você.
+        </p>
+        <div style="display:flex; gap:1rem; justify-content:center; flex-wrap:wrap;">
+          <a href="https://wa.me/5535999990000" target="_blank" class="btn-primary">Agendar pelo WhatsApp</a>
+          <a href="tel:+5535999990000" class="btn-outline">Ligar agora</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 <strong>Lumière Studio</strong> — Todos os direitos reservados.</p>
+    <p style="margin-top:0.4rem;">Feito com cuidado para quem cuida de você.</p>
+  </footer>
+
+</body>
+</html>
